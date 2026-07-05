@@ -1,0 +1,25 @@
+# Large media stays out of git (Drive is the master store; images remain versioned)
+*.mp4
+*.mov
+*.webm
+inbox/*
+!inbox/.gitkeep
+logs/*
+!logs/.gitkeep
+.DS_Store
+
+# Personal projects stay local — only the scaffold template is shared.
+# (project.json holds private Drive share links; references/ may hold
+#  copyrighted images; result JSONs embed account-specific CDN URLs)
+projects/*
+!projects/_template
+!projects/_template/**
+
+# Machine-specific state — every clone must verify its own environment
+config/hf_calibrated
+.omc/
+
+# Secrets & local settings (never commit)
+.env
+.env.*
+.claude/settings.local.json

@@ -1,0 +1,32 @@
+{
+  "name": "",
+  "created": "",
+  "status": "idea",
+  "settings": {
+    "aspect_ratio": "9:16",
+    "image_model": "nano_banana_2",
+    "video_model": null,
+    "max_clip_seconds": 15,
+    "audio": "off",
+    "roughcut": "manual"
+  },
+  "idea": {
+    "logline": "",
+    "tone": "",
+    "target_length_sec": 0,
+    "approved": false,
+    "approved_at": null
+  },
+  "characters": [],
+  "locations": [],
+  "storyboard": {
+    "shotlist_approved": false,
+    "shots": []
+  },
+  "credits": {
+    "unit_cost_image": 2,
+    "unit_cost_video_per_clip": 22.5,
+    "last_check": "2026-07-05T05:15:00Z"
+  },
+  "log": []
+}
