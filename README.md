@@ -1,4 +1,4 @@
-# Video Studio 🎬
+# Hesse 🎬
 
 An AI video production pipeline you operate **from your phone** (Claude app).
 **Idea → Character sheets → Locations → Storyboard → Video renders → Review/revisions → (optional) Rough cut** —
@@ -30,7 +30,7 @@ automated with Claude Code + the visuality skill + the Higgsfield CLI, with a pu
 
 ```bash
 # 1) Copy this folder anywhere on your always-on machine, then
-cd video-studio
+cd Hesse
 ./scripts/setup.sh          # reports anything missing -> fix and re-run
 
 # 2) Auth (as setup.sh instructs)
@@ -42,7 +42,7 @@ rclone config               # remote name 'gdrive', type: drive, accept defaults
 ```
 
 After start.sh:
-1. Press **Spacebar** in the session screen to show the QR → scan it with the Claude app (or pick `video-studio` in the app's Code tab)
+1. Press **Spacebar** in the session screen to show the QR → scan it with the Claude app (or pick `hesse` in the app's Code tab)
 2. In the session, run `/config` → enable **Push when Claude decides**
 3. Press **Ctrl+B, then D** to leave the session running in the background — you can close the terminal
 

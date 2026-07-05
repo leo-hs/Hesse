@@ -1,4 +1,4 @@
-# Video Studio — Operating Rules
+# Hesse — Operating Rules
 
 This repository is an **AI video production pipeline operated from a phone** (Claude app via Remote Control).
 Pipeline: Idea → Characters → Locations → Storyboard → Video render → Review/revisions → (optional) Rough cut.

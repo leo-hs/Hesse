@@ -326,7 +326,7 @@ If the user requests multiple shots in one ask (a batch — e.g., "give me the c
 
 ## AUTOMATION ADDENDUM — producer pipeline integration
 
-Applies only when this skill runs in automated mode alongside the producer skill in this repository (video-studio). **Every prompt-body composition rule above remains fully in force** — only the delivery mechanics change:
+Applies only when this skill runs in automated mode alongside the producer skill in this repository (hesse). **Every prompt-body composition rule above remains fully in force** — only the delivery mechanics change:
 
 1. **Delivery**: "The user pastes the code block straight into Higgsfield" no longer applies. Save the prompt to a file (`characters/*.txt`, `locations/*.txt`, `shots/*.txt`) and let producer execute it via `scripts/hf_generate.sh --prompt-file`. The pre-prompt confirmation step is unchanged.
 2. **Reference images (supplements Rule 3)**: the no-@image-tags rule still holds for the prompt body. Reference attachment happens via the `hf_generate.sh --ref <path>` argument instead of the Higgsfield UI.

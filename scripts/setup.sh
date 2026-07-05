@@ -5,7 +5,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 REMOTE="${DRIVE_REMOTE:-gdrive}"; DRIVE_ROOT="${DRIVE_ROOT:-VideoStudio}"
 ok(){ echo "  [OK]  $*"; }; warn(){ echo "  [!!]  $*"; }; FAIL=0
 
-echo "== Video Studio setup check =="
+echo "== Hesse setup check =="
 
 # 1) Claude Code (push notifications require v2.1.110+)
 if command -v claude >/dev/null 2>&1; then

@@ -12,16 +12,16 @@ if tmux has-session -t "$SESSION" 2>/dev/null; then
 fi
 
 if [[ "$(uname)" == "Darwin" ]]; then
-  CMD="caffeinate -dims claude remote-control --name video-studio"
+  CMD="caffeinate -dims claude remote-control --name hesse"
 else
-  CMD="claude remote-control --name video-studio"
+  CMD="claude remote-control --name hesse"
   echo "[note] Linux/Windows: disable OS sleep in power settings. If the machine sleeps, notifications stop."
 fi
 
 tmux new-session -d -s "$SESSION" -c "$ROOT" "$CMD"
 echo "Session started."
 echo "  - Show QR code: press Spacebar in the session screen"
-echo "  - Connect phone: Claude app -> Code tab -> 'video-studio', or scan the QR"
+echo "  - Connect phone: Claude app -> Code tab -> 'hesse', or scan the QR"
 echo "  - Enable push: in the session run /config -> turn on 'Push when Claude decides'"
 echo "  - Detach (keep running in background): press Ctrl+B, then D"
 exec tmux attach -t "$SESSION"
